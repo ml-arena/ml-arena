@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/ml-arena/ml-arena/discussions/categories/q-a
+    about: How do I…? Ask the community.
+  - name: A problem with the Python SDK or the mlarena command
+    url: https://github.com/ml-arena/mlarena-sdk/issues
+    about: The SDK has its own tracker.
+  - name: Report a security problem privately
+    url: https://github.com/ml-arena/ml-arena/security/advisories/new
+    about: Never in a public issue.

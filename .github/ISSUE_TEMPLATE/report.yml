@@ -1,0 +1,29 @@
+name: Report a problem
+description: Something on ml-arena.com did not work as it should.
+labels: ["needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is **public**. Do not paste code, datasets, grades, emails or anything about another person.
+        A security problem or a way to cheat (reading hidden data, getting out of a run): report it privately from the **Security** tab.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Filled in by ML-Arena when you came from the site. Remove anything you do not want public.
+      render: text
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: This issue holds no code, data, grades or personal details, and it is not a security or cheating problem.
+          required: true
